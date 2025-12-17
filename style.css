@@ -1,0 +1,398 @@
+/* --------------------------------------------------
+   GLOBAL DESIGN
+-------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f0f2ff;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Smooth animations */
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  margin-bottom: 60px;
+}
+
+/* --------------------------------------------------
+   HERO SECTION
+-------------------------------------------------- */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #ff78c6, #6a67ff);
+  color: white;
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffffff;
+  color: #6a67ff;
+  padding: 14px 32px;
+  border-radius: 30px;
+  font-size: 16px;
+  text-decoration: none;
+  margin-top: 30px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #eceaff;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.btn.small {
+  padding: 10px 20px;
+}
+
+/* --------------------------------------------------
+   FEATURES SECTION
+-------------------------------------------------- */
+.features {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #2f2b5f;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.card h3 {
+  color: #423d94;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* --------------------------------------------------
+   PAGE HEADERS
+-------------------------------------------------- */
+.page-header {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #6a67ff, #7d91ff);
+  color: white;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  margin-bottom: 40px;
+  box-shadow: 0 25px 30px rgba(0,0,0,0.12);
+}
+
+.page-header h1 {
+  font-size: 36px;
+}
+
+/* --------------------------------------------------
+   SERVICE GRID
+-------------------------------------------------- */
+.service-grid {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.service-box {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s ease;
+}
+
+.service-box:hover {
+  transform: translateY(-10px);
+  background: #f8f6ff;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* --------------------------------------------------
+   PROVIDERS
+-------------------------------------------------- */
+.provider-list {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.provider-card {
+  padding: 25px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.provider-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* --------------------------------------------------
+   BOOKING
+-------------------------------------------------- */
+.booking-box {
+  padding: 25px;
+  max-width: 420px;
+  margin: auto;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+}
+
+.booking-box input {
+  padding: 14px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 14px;
+  width: 100%;
+}
+
+/* --------------------------------------------------
+   ADMIN
+-------------------------------------------------- */
+.admin-grid {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.admin-card {
+  padding: 25px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.admin-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* --------------------------------------------------
+   FOOTER
+-------------------------------------------------- */
+footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 60px;
+  color: #666;
+  background: #ececff;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  box-shadow: 0 -8px 20px rgba(0,0,0,0.12);
+}
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 18px 30px;
+  background: white;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #6a67ff;
+  text-decoration: none;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #6a67ff;
+}
+/* LOGIN PAGE */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.login-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  width: 350px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+  color: #6a67ff;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.signup-text {
+  margin-top: 15px;
+}
+/* POPULAR SERVICES */
+.popular {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.popular-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.popular-card {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-weight: 600;
+}
+
+/* HOW IT WORKS */
+.how {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.how-step {
+  background: #eceaff;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-weight: 600;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.test-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.test-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  font-style: italic;
+}
+/* THANK YOU PAGE */
+.thank-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  padding: 20px;
+}
+
+.thank-card {
+  text-align: center;
+  padding: 50px 30px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+  max-width: 450px;
+  animation: popUp 0.6s ease;
+}
+
+.thank-card h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #6a67ff;
+}
+
+.thank-card p {
+  margin: 8px 0;
+  color: #444;
+  font-size: 16px;
+}
+
+@keyframes popUp {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

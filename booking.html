@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+  <a href="index.html" class="nav-logo">Local Services Finder</a>
+  <div class="nav-links">
+    <a href="services.html">Services</a>
+    <a href="login.html">Login</a>
+  </div>
+</nav>
+<button onclick="loadData()">Load</button>
+<div id="result"></div>
+
+<script>
+function loadData() {
+  fetch("data.json")
+    .then(response => response.json())
+    .then(data => {
+      document.getElementById("result").innerHTML = data.name;
+    })
+    .catch(error => console.error(error));
+}
+</script>
+<header class="page-header">
+  <h1>Book Your Service</h1>
+</header>
+
+<div class="booking-box">
+  <label>Select Date</label>
+  <input type="date">
+
+  <label>Select Time</label>
+  <input type="time">
+
+  <label>Your Address</label>
+  <input type="text" placeholder="Enter full address">
+
+  <a href="thankyou.html" class="btn">Confirm Booking</a>
+</div>
+
+<footer>
+  <p>© 2025 Local Services Finder</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
